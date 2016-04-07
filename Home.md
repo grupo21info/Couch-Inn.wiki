@@ -1,4 +1,4 @@
-**###                            ¡Bienvenidos a la Wiki!**
+**                            ¡Bienvenidos a la Wiki!**
 ## **GRUPO 21**
 
 **Integrantes:** 
