@@ -1,7 +1,8 @@
 **###                            ¡Bienvenidos a la Wiki!**
 ## **GRUPO 21**
 
-**Integrantes:** *BARRETO, Cristian. **(Product Owner - Scrum Team)**
+**Integrantes:** 
+             * BARRETO, Cristian. **(Product Owner - Scrum Team)**
              * CORBATTA, Emiliana **(Scrum Master - Scrum Team)**
              * RIGONAT, Manuel. **(Scrum Team)**
 
