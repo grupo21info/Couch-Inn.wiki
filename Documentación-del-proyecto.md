@@ -1,0 +1,1 @@
+#Documentacion que se va generando (Bocetos - Cuestiones de diseño)
