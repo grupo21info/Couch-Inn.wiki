@@ -3,9 +3,11 @@
 
 **Integrantes:** 
 
+             * NUCILLI, Emanuel. **(Scrum Master)**
+
              * BARRETO, Cristian. **(Product Owner - Scrum Team)**
 
-             * CORBATTA, Emiliana **(Scrum Master - Scrum Team)**
+             * CORBATTA, Emiliana **(Product Owner- Scrum Team)**
 
              * RIGONAT, Manuel. **(Scrum Team)**
 
