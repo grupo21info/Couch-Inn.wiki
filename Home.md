@@ -5,11 +5,13 @@
 
              * NUCILLI, Emanuel. **(Scrum Master)**
 
-             * BARRETO, Cristian. **(Product Owner - Scrum Team)**
+             * BARRETO, Cristian. **(Scrum Team)**
 
-             * CORBATTA, Emiliana **(Product Owner- Scrum Team)**
+             * CORBATTA, Emiliana **(Scrum Team)**
 
              * RIGONAT, Manuel. **(Scrum Team)**
+
+             * Couch Inn. **(Product Owner)**
 
 Descripción del proyecto: 
 
