@@ -24,3 +24,4 @@ Terminamos con el armado del SRS.
 **11. 08/04/2016.** Comenzamos a realizar el diagrama entidad-relación para la segunda entrega.
 
 **12. 10/04/2016.** Comenzamos a realizar las historias de usuarios para poder hacer las consultas necesarias en el próximo encuentro. 
+Empezamos a realizar el Plan de Gestión del proyecto. 
