@@ -19,4 +19,8 @@ Terminamos con el armado del SRS.
 
 **9. 04/04/2016.** Revisamos las entrevistas con el formato formal de la entrega y el SRS. 
 
-**10. 07/04/2016. ** Realizamos la primer entrega por GitHub y Webunlp. 
+**10. 07/04/2016.** Realizamos la primer entrega por GitHub y Webunlp. 
+
+**11. 08/04/2016.** Comenzamos a realizar el diagrama entidad-relación para la segunda entrega.
+
+**12. 10/04/2016.** Comenzamos a realizar las historias de usuarios para poder hacer las consultas necesarias en el próximo encuentro. 
