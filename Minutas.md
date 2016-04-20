@@ -32,4 +32,4 @@ Empezamos a realizar el Plan de Gestión del proyecto.
 
 **15. 18/04/2016.** Concluímos con la entrevista para poder subir los archivos necesarios a GitHub.
 
-**16. 20/04/2016.** Realizamos el diagrama entidad-relación en el formato correspondiente para su entrega. 
+**16. 20/04/2016.** Realizamos el diagrama entidad-relación en el formato correspondiente. Realizamos la segunda entrega. 
