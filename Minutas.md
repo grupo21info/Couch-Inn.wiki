@@ -26,8 +26,10 @@ Terminamos con el armado del SRS.
 **12. 10/04/2016.** Comenzamos a realizar las historias de usuarios para poder hacer las consultas necesarias en el próximo encuentro. 
 Empezamos a realizar el Plan de Gestión del proyecto. 
 
-**13. 12/04/2016. ** Realizamos una nueva entrevista para realizar en el próximo encuentro.
+**13. 12/04/2016.** Realizamos una nueva entrevista para realizar en el próximo encuentro.
 
-**14. 15/04/2016. ** Realizamos la 3ra entrevista. Concluímos con el diagrama entidad-relación y las historias de usuario para poder realizar la entrega correspondiente. 
+**14. 15/04/2016.** Realizamos la 3ra entrevista. Concluímos con el diagrama entidad-relación y las historias de usuario para poder realizar la entrega correspondiente. 
 
-**15. 18/04/2016. ** Concluímos con la entevista para poder subir los archivos necesarios a GitHub.
+**15. 18/04/2016.** Concluímos con la entrevista para poder subir los archivos necesarios a GitHub.
+
+**16. 20/04/2016.** Realizamos el diagrama entidad-relación en el formato correspondiente para su entrega. 
