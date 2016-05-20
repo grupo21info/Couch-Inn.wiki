@@ -32,4 +32,20 @@ Empezamos a realizar el Plan de Gestión del proyecto.
 
 **15. 18/04/2016.** Concluímos con la entrevista para poder subir los archivos necesarios a GitHub.
 
-**16. 20/04/2016.** Realizamos el diagrama entidad-relación en el formato correspondiente. Realizamos la segunda entrega. 
+**16. 20/04/2016.** Realizamos el diagrama entidad-relación en el formato correspondiente. Realizamos la segunda entrega.
+
+**17.  21/04/2016.**  Comenzamos a realizar las primeras actividades para la 3ra entrega. 
+
+**18. 25/04/2016.** Terminamos de realizar el PGP para su respectiva entrega.
+
+**19. 04/05/2016.** Repasamos y corregimos detalles de la entrega a realizar.
+
+**20. 05/05/2016.** Realizamos la 3ra entrega.
+
+**21. 06/05/2016.** Hicimos consultas sobre la 4ta entrega de Diseño y Riesgos. Comenzamos a realizar los primeros puntos sobre el diseño.
+
+**22. 11/05/2016.** Terminamos de realizar el archivo correspondiente al Diseño y comenzamos planteando los riesgos.
+
+**23. 16/05/2016.** Terminamos el archivo de Riesgos para realizar la 4ta entrega.
+
+**24. 19/05/2016.** Repasamos el archivo de diseño y el de riesgos. Realizamos la entrega de los mismos. 
