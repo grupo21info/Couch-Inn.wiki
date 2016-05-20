@@ -49,3 +49,5 @@ Empezamos a realizar el Plan de Gestión del proyecto.
 **23. 16/05/2016.** Terminamos el archivo de Riesgos para realizar la 4ta entrega.
 
 **24. 19/05/2016.** Repasamos el archivo de diseño y el de riesgos. Realizamos la entrega de los mismos. 
+
+**25. 20/05/206.** Comenzamos a realizar las puntuaciones de las historias de la pila para su pronta implementación.  
