@@ -50,4 +50,6 @@ Empezamos a realizar el Plan de Gestión del proyecto.
 
 **24. 19/05/2016.** Repasamos el archivo de diseño y el de riesgos. Realizamos la entrega de los mismos. 
 
-**25. 20/05/206.** Comenzamos a realizar las puntuaciones de las historias de la pila para su pronta implementación.  
+**25. 20/05/2016.** Comenzamos a realizar las puntuaciones de las historias de la pila para su pronta implementación. 
+
+**26. 26/05/2016.** Corregimos los errores correspondientes a la 3º entrega y comenzamos a hacer la corrección de la 4º entrega. Puntuamos las historias de usuario para la primera demo. Acordamos que el Scrum Master para la primera demo será Emiliana Corbatta. 
