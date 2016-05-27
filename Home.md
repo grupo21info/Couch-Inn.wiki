@@ -3,13 +3,11 @@
 
 **Integrantes:** 
 
-             * NUCILLI, Emanuel. **(Scrum Master)**
+             * BARRETO, Cristian. **(Scrum Team - Scrum Master de la 2º Demo)**
 
-             * BARRETO, Cristian. **(Scrum Team)**
+             * CORBATTA, Emiliana **(Scrum Team - Scrum Master de la 1º Demo)**
 
-             * CORBATTA, Emiliana **(Scrum Team)**
-
-             * RIGONAT, Manuel. **(Scrum Team)**
+             * RIGONAT, Manuel. **(Scrum Team - Scrum Master de la 3º Demo)**
 
              * Couch Inn. **(Product Owner)**
 
