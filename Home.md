@@ -3,9 +3,9 @@
 
 **Integrantes:** 
 
-             * BARRETO, Cristian. **(Scrum Team - Scrum Master de la 2º Demo)**
-
              * CORBATTA, Emiliana **(Scrum Team - Scrum Master de la 1º Demo)**
+
+             * BARRETO, Cristian. **(Scrum Team - Scrum Master de la 2º Demo)**
 
              * RIGONAT, Manuel. **(Scrum Team - Scrum Master de la 3º Demo)**
 
