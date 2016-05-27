@@ -30,26 +30,48 @@ Empezamos a realizar el Plan de Gestión del proyecto.
 
 **14. 15/04/2016.** Realizamos la 3ra entrevista. Concluímos con el diagrama entidad-relación y las historias de usuario para poder realizar la entrega correspondiente. 
 
-**15. 18/04/2016.** Concluímos con la entrevista para poder subir los archivos necesarios a GitHub.
+**15. 16/04/2016.** Creamos la Base de Datos. 
 
-**16. 20/04/2016.** Realizamos el diagrama entidad-relación en el formato correspondiente. Realizamos la segunda entrega.
+**16. 17/04/2016.** Implementamos el código HTML.
 
-**17.  21/04/2016.**  Comenzamos a realizar las primeras actividades para la 3ra entrega. 
+**17. 18/04/2016.** Concluímos con la entrevista para poder subir los archivos necesarios a GitHub.
 
-**18. 25/04/2016.** Terminamos de realizar el PGP para su respectiva entrega.
+**18. 20/04/2016.** Realizamos el diagrama entidad-relación en el formato correspondiente. Realizamos la segunda entrega.
 
-**19. 04/05/2016.** Repasamos y corregimos detalles de la entrega a realizar.
+**19.  21/04/2016.**  Comenzamos a realizar las primeras actividades para la 3ra entrega. 
 
-**20. 05/05/2016.** Realizamos la 3ra entrega.
+**20. 22/04/2016.** Desarrollamos el módulo alta_usuario.php
 
-**21. 06/05/2016.** Hicimos consultas sobre la 4ta entrega de Diseño y Riesgos. Comenzamos a realizar los primeros puntos sobre el diseño.
+**21. 23/04/2016.** Desarrollamos el módulo alta_couch.php
 
-**22. 11/05/2016.** Terminamos de realizar el archivo correspondiente al Diseño y comenzamos planteando los riesgos.
+**22. 24/04/2016.** Desarrollamos el módulo premium.php
 
-**23. 16/05/2016.** Terminamos el archivo de Riesgos para realizar la 4ta entrega.
+**23. 25/04/2016.** Terminamos de realizar el PGP para su respectiva entrega.
 
-**24. 19/05/2016.** Repasamos el archivo de diseño y el de riesgos. Realizamos la entrega de los mismos. 
+**24. 28/04/2016.** Desarrollamos el módulo valida.php
 
-**25. 20/05/2016.** Comenzamos a realizar las puntuaciones de las historias de la pila para su pronta implementación. 
+**25. 30/04/2016.** Desarrollamos el módulo validaUsuario.php
 
-**26. 26/05/2016.** Corregimos los errores correspondientes a la 3º entrega y comenzamos a hacer la corrección de la 4º entrega. Puntuamos las historias de usuario para la primera demo. Acordamos que el Scrum Master para la primera demo será Emiliana Corbatta. 
+**26. 04/05/2016.** Repasamos y corregimos detalles de la entrega a realizar.
+
+**27. 05/05/2016.** Realizamos la 3ra entrega. Realizamos modificaciones sobre los módulos desarrollados hasta el momento.
+
+**28. 06/05/2016.** Hicimos consultas sobre la 4ta entrega de Diseño y Riesgos. Comenzamos a realizar los primeros puntos sobre el diseño.
+
+**29. 10/05/2016.** Comenzamos con el desarrollo de nuevos módulos, como agregar tipos de couch.
+
+**30. 11/05/2016.** Terminamos de realizar el archivo correspondiente al Diseño y comenzamos planteando los riesgos.
+
+**31. 15/05/2016.** Realizamos una reunión grupal para continuar con la codificación.
+
+**32. 16/05/2016.** Terminamos el archivo de Riesgos para realizar la 4ta entrega.
+
+**33. 19/05/2016.** Repasamos el archivo de diseño y el de riesgos. Realizamos la entrega de los mismos. 
+
+**34. 20/05/2016.** Comenzamos a realizar las puntuaciones de las historias de la pila para su pronta implementación. Corregimos errores sobre los módulos implementados hasta entonces. 
+
+**35. 25/05/2016.** Reunión del grupo para la definición de estructuras de datos que se utilizarán en nuevos módulos 
+
+**36. 26/05/2016.** Corregimos los errores correspondientes a la 3º entrega y comenzamos a hacer la corrección de la 4º entrega. Puntuamos las historias de usuario para la primera demo. Acordamos que el Scrum Master para la primera demo será Emiliana Corbatta. 
+
+**37. 27/05/2016.** Realizamos una reunión para verificar el funcionamiento de las partes del sistema hasta ahora implementadas. Realizamos modificaciones sobre distintos módulos para corregir errores del sistema sobre la base de datos. 
