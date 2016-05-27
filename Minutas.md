@@ -74,4 +74,4 @@ Empezamos a realizar el Plan de Gestión del proyecto.
 
 **36. 26/05/2016.** Corregimos los errores correspondientes a la 3º entrega y comenzamos a hacer la corrección de la 4º entrega. Puntuamos las historias de usuario para la primera demo. Acordamos que el Scrum Master para la primera demo será Emiliana Corbatta. 
 
-**37. 27/05/2016.** Realizamos una reunión para verificar el funcionamiento de las partes del sistema hasta ahora implementadas. Realizamos modificaciones sobre distintos módulos para corregir errores del sistema sobre la base de datos. 
+**37. 27/05/2016.** Realizamos una reunión para verificar el funcionamiento de las partes del sistema hasta ahora implementadas. Realizamos modificaciones sobre distintos módulos para corregir errores del sistema sobre la base de datos. Modificamos ciertos aspectos del diseño del sistema.  
