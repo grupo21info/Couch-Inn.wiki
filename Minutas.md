@@ -75,3 +75,24 @@ Empezamos a realizar el Plan de Gestión del proyecto.
 **36. 26/05/2016.** Corregimos los errores correspondientes a la 3º entrega y comenzamos a hacer la corrección de la 4º entrega. Puntuamos las historias de usuario para la primera demo. Acordamos que el Scrum Master para la primera demo será Emiliana Corbatta. 
 
 **37. 27/05/2016.** Realizamos una reunión para verificar el funcionamiento de las partes del sistema hasta ahora implementadas. Realizamos modificaciones sobre distintos módulos para corregir errores del sistema sobre la base de datos. Modificamos ciertos aspectos del diseño del sistema.  
+
+
+30/05: Se corrigieron errores en distintos modulos.
+2/06: Se implementaron los modulo modificarPerfil.php,modificar_tipo,perfil.php y se continuo con la correccion de errores
+4/06: Presentacion de la primer demo
+6/06: Reunion del grupo para ver los resultados de la primer demo.
+9/06: Planificacion de los tiempos a utilizar para la segunda demo.
+11/06: Implementacion de los modulos agregar_couch, modificar_couch, despublicar_couch.
+13/06: Implementacion de los modulos republicar_couch,puntuar_usuario.
+17/06:Implementacion de nuevos modulos y correccion de errores en estos.
+20/06: Reunion del grupo para ver el estado de la segunda demo.
+21/06: Implementacion de los modulos faltantes para la segunda demo.
+22/06: Ultima correccion de errores previa a la segunda demo.
+24/06:Presentacion de la segunda demo.
+27/06:Reunion del grupo para ver los resultados de la segunda demo.
+31/06: Planificacion para la tercer demo.
+02/07: Correccion de los modulos rechazados en la segunda demo.
+04/07: Implementacion de modulos nuevos y continuacion de correccion de errores.
+07/07: Reunion de grupo para ver el estado de la tercer demo.
+10/07: Se corrigieron errores en distintos modulos.
+13/07: Últimas correcciones a modulos.
