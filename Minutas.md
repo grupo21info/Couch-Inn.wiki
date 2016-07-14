@@ -1,4 +1,4 @@
-**Aquí quedará plasmado el registro de las reuniones realizadas y las decisiones que se van tomando al respecto:** 
+**Aquí quedará plasmado el registro de las reuniones realizadas y las decisiones que se vayan tomando para la correcta realización del trabajo:** 
 
 **1. 10/03/2016.** Planteamos la primer entrevista.
 
