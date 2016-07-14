@@ -1,4 +1,4 @@
-**Aquí quedara plasmado el registro de las reuniones realizadas y las decisiones que se van tomando al respecto:** 
+**Aquí quedará plasmado el registro de las reuniones realizadas y las decisiones que se van tomando al respecto:** 
 
 **1. 10/03/2016.** Planteamos la primer entrevista.
 
@@ -70,29 +70,50 @@ Empezamos a realizar el Plan de Gestión del proyecto.
 
 **34. 20/05/2016.** Comenzamos a realizar las puntuaciones de las historias de la pila para su pronta implementación. Corregimos errores sobre los módulos implementados hasta entonces. 
 
-**35. 25/05/2016.** Reunión del grupo para la definición de estructuras de datos que se utilizarán en nuevos módulos 
+**35. 25/05/2016.** Nos reunimos en grupo para la definición de estructuras de datos que se utilizarán en nuevos módulos. 
 
 **36. 26/05/2016.** Corregimos los errores correspondientes a la 3º entrega y comenzamos a hacer la corrección de la 4º entrega. Puntuamos las historias de usuario para la primera demo. Acordamos que el Scrum Master para la primera demo será Emiliana Corbatta. 
 
 **37. 27/05/2016.** Realizamos una reunión para verificar el funcionamiento de las partes del sistema hasta ahora implementadas. Realizamos modificaciones sobre distintos módulos para corregir errores del sistema sobre la base de datos. Modificamos ciertos aspectos del diseño del sistema.  
 
+**38. 30/05/20160** Se corrigieron errores en distintos módulos.
 
-30/05: Se corrigieron errores en distintos modulos.
-2/06: Se implementaron los modulo modificarPerfil.php,modificar_tipo,perfil.php y se continuo con la correccion de errores
-4/06: Presentacion de la primer demo
-6/06: Reunion del grupo para ver los resultados de la primer demo.
-9/06: Planificacion de los tiempos a utilizar para la segunda demo.
-11/06: Implementacion de los modulos agregar_couch, modificar_couch, despublicar_couch.
-13/06: Implementacion de los modulos republicar_couch,puntuar_usuario.
-17/06:Implementacion de nuevos modulos y correccion de errores en estos.
-20/06: Reunion del grupo para ver el estado de la segunda demo.
-21/06: Implementacion de los modulos faltantes para la segunda demo.
-22/06: Ultima correccion de errores previa a la segunda demo.
-24/06:Presentacion de la segunda demo.
-27/06:Reunion del grupo para ver los resultados de la segunda demo.
-31/06: Planificacion para la tercer demo.
-02/07: Correccion de los modulos rechazados en la segunda demo.
-04/07: Implementacion de modulos nuevos y continuacion de correccion de errores.
-07/07: Reunion de grupo para ver el estado de la tercer demo.
-10/07: Se corrigieron errores en distintos modulos.
-13/07: Últimas correcciones a modulos.
+**39. 02/06/2016.** Se implementaron los módulos modificarPerfil.php, modificar_tipo,perfil.php y se continuó con la corrección de errores
+
+**40. 04/06/2016.** Presentación de la primer demo - Scrum Master: Emiliana Corbatta.
+
+**41. 06/06/2016.** Reunión del grupo para ver los resultados de la primer demo.
+
+**42. 09/06/2016.** Planificación de los tiempos a utilizar para la segunda demo.
+
+**43. 11/06/2016.** Implementación de los módulos agregar_couch, modificar_couch, despublicar_couch.
+
+**44. 13/06/2016.** Implementación de los módulos republicar_couch, puntuar_usuario.
+
+**45. 17/06/2016.** Implementación de nuevos módulos y corrección de errores en éstos.
+
+**46. 20/06/2016.** Reunión del grupo para ver el estado de la segunda demo.
+
+**47. 21/06/2016.** Implementación de los módulos faltantes para la segunda demo.
+
+**48. 22/06/2016.** Última corrección de errores previos a la demo.
+
+**49. 24/06/2016.** Presentación de la segunda demo. Scrum Master: Cristian Barreto.
+
+**50. 27/06/2016.** Reunión del grupo para ver los resultados de la segunda demo.
+
+**51. 31/06/2016.** Planificación para la tercer demo.
+
+**52. 02/07/2016.** Corrección de los módulos rechazados en la segunda demo.
+
+**53. 04/07/2016.** Implementacion de modulos nuevos y continuación de corrección de errores.
+
+**54. 07/07/2016.** Reunión de grupo para ver el estado de la tercer demo.
+
+**55. 10/07/2016.** Se corrigieron errores en distintos módulos.
+
+**56. 13/07/2016.** Últimas correcciones a módulos.
+
+**57. 14/07/2016.** Prueba de los distintos módulos para la última demo.
+
+**58. 15/07/2016.** Se realizó la tercera demo. Scrum Master: Manuel rigonat. 
